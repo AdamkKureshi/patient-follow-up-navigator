@@ -1,0 +1,8 @@
+{
+  "eligible_clinics": ["Clinic A", "Clinic B"],
+  "slots": [
+    {"id": "a-thu-1000", "clinic": "Clinic A", "starts_at": "2026-12-10T10:00:00", "travel_minutes": 20},
+    {"id": "b-thu-0900", "clinic": "Clinic B", "starts_at": "2026-12-10T09:00:00", "travel_minutes": 35},
+    {"id": "b-fri-1100", "clinic": "Clinic B", "starts_at": "2026-12-11T11:00:00", "travel_minutes": 35}
+  ]
+}
