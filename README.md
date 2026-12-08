@@ -1,5 +1,7 @@
 # Patient Follow-Up Navigator
 
+**[Try the live demo](https://patient-follow-up-navigator.streamlit.app/)**
+
 A Streamlit portfolio prototype for studying how people **understand an automated recommendation and decide whether it works for them**. Inspired by my master's research on TB patient pathways in Pakistan, it models the step after a clinician requests follow-up and before a patient chooses an appointment.
 
 ## What to try
